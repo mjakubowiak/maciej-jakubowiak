@@ -2,7 +2,7 @@
 website: yes
 ---
 
-![[menu]]
+[najnowsze teksty](najnowsze.md) – [biogram i zdjęcie](bio.md) – [kontakt](kontakt.md)
 
 ## A to ostatnie rzeczy, które napisałem:
 
