@@ -4,6 +4,7 @@ website: yes
 
 [najnowsze teksty](najnowsze.md) – [biogram i zdjęcie](bio.md) – [kontakt](kontakt.md)
 
+
 ## A to ostatnie rzeczy, które napisałem:
 
 ### [Połączenie bezpośrednie | Dwutygodnik](https://www.dwutygodnik.com/felieton/12811-polaczenie-bezposrednie.html)
