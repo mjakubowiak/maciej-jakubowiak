@@ -2,10 +2,17 @@
 website: yes
 ---
 
-[najnowsze teksty](najnowsze.md) – [kontakt](kontakt.md) – [biogram i zdjęcie](bio.md)
-
+![[menu]]
 
 ## A to ostatnie rzeczy, które napisałem:
+
+### [Połączenie bezpośrednie | Dwutygodnik](https://www.dwutygodnik.com/felieton/12811-polaczenie-bezposrednie.html)
+
+> Teksty z „Dwutygodnika” można subskrybować za pomocą kanałów RSS. Wydawałoby się, że to jakaś techniczna sprawa. Ale w gruncie rzeczy chodzi o to, jak będzie wyglądał internet przyszłości
+
+### [Ci dwaj tam | Duma i wstyd. Opowiadania wokół Dwurnika](https://sklep3.artmuseum.pl/towary/duma-i-wstyd-siedem-opowiadan-i-poemat-t484.html)
+
+> Ci dwaj tam, co się gapią, a gdyby tak przyleźli, bo dość się już napatrzyli i nagle coś ich wzięło? Ześlizgnęli się po zardzewiałej drabinie, obeszli kamienicę i stanęli w bramie, jakby o nic im nie chodziło i nic ich nie łączyło. Obaj młodzi, już nie chłopcy, jeszcze nie mężczyźni, już doświadczeni, jeszcze nie zużyci
 
 ### [Cała wstecz | Dwutygodnik](https://www.dwutygodnik.com/artykul/12388-cala-wstecz.html)
 
