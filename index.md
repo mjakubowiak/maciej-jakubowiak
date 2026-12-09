@@ -27,6 +27,10 @@ website: yes
 
 > Nic tego nie zapowiadało, po prostu się stało. Pewnego dnia pokochałem hokej. I wszystko, co się z nim wiąże: ślizgawki, łyżwy, sprzęt, mecze lokalnego klubu, transmisje z zagranicy, w końcu sam zacząłem trenować. Zakochałem się. Miałem swoje sprawy, pracę, rodzinę, książkę do napisania, i jasne, robiłem swoje, ale kręcił mnie tylko hokej. Do obiadu oglądałem filmiki treningowe, wieczorami transmisje meczów, trzy albo cztery razy w tygodniu chodziłem na lodowisko i uczyłem się przeplatanki tyłem. Przepadłem.
 
+### [Ci dwaj tam | „Duma i wstyd”. Opowiadania wokół Dwurnika](https://sklep3.artmuseum.pl/towary/duma-i-wstyd-siedem-opowiadan-i-poemat-t484.html)
+
+> Ci dwaj tam, co się gapią, a gdyby tak przyleźli, bo dość się już napatrzyli i nagle coś ich wzięło? Ześlizgnęli się po zardzewiałej drabinie, obeszli kamienicę i stanęli w bramie, jakby o nic im nie chodziło i nic ich nie łączyło. Obaj młodzi, już nie chłopcy, jeszcze nie mężczyźni, już doświadczeni, jeszcze nie zużyci
+
 ### [Ali Smith jest szybka | Miesięcznik ZNAK](https://www.miesiecznik.znak.com.pl/ali-smith-jest-szybka/)
 
 > Akceptacja dla emocjonalnych komplikacji sprawia, że Ali Smith jest pisarką nie tylko ciekawą czy intrygującą, ale po prostu wielką. Nie boi się konfrontować postaci ze złożonością świata, pozwala im myśleć o polityce, doświadczać bezsilności, wygłaszać opinie piękne i kompletnie głupie.
