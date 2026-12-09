@@ -2,7 +2,7 @@
 website: yes
 ---
 
-![](menu.md)
+[najnowsze teksty](najnowsze.md) – [biogram i zdjęcie](bio.md) – [kontakt](kontakt.md)
 
 
 ## To mój biogram, gdyby ktoś potrzebował
