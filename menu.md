@@ -2,4 +2,4 @@
 website: yes
 ---
 
-[najnowsze teksty](najnowsze.md) – [kontakt](kontakt.md) – [biogram i zdjęcie](bio.md)
+[najnowsze teksty](najnowsze.md) – [biogram i zdjęcie](bio.md) – [kontakt](kontakt.md)
