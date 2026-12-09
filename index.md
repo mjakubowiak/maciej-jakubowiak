@@ -15,7 +15,7 @@ website: yes
 
 ![](obrazki/ostatni.jpeg)
 
-**[„Nieuchronny plagiat"](http://wydawnictwo.ibl.waw.pl/serie-wydawnicze/nowa-humanistyka/nieuchronny-plagiat?vid=2)** (Wydawnictwo IBL PAN, 2017)
+**[„Nieuchronny plagiat"](https://wydawnictwo.ibl.waw.pl/pl/products/nieuchronny-plagiat-prawo-autorskie-w-nowoczesnym-dyskursie-literackim-146.htm)** (Wydawnictwo IBL PAN, 2017)
 
 ![](obrazki/plagiat.jpeg)
 
